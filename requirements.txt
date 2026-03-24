@@ -1,0 +1,7 @@
+langchain-google-genai
+langchain-community
+langgraph
+tavily-python
+chromadb
+pypdf
+python-dotenv

@@ -1,0 +1,11 @@
+# Security
+.env
+
+# Virtual Environment
+venv/
+__pycache__/
+
+# Databases and Data
+enterprise_db/
+data/
+*.sqlite3
